@@ -92,10 +92,10 @@ I enjoy exploring different areas of technology, from developing web and mobile 
 
 ---
 
-### 📈 Aktivitas Kontribusi
+### 📈 GitHub Contribution
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadrifaii&theme=react-dark&hide_border=true&area=true" width="100%" />
+  <img src="https://raw.githubusercontent.com/muhammadrifaii/muhammadrifaii/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 </p>
 
 ---
